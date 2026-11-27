@@ -12,30 +12,33 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/css/home.css" rel="stylesheet">
   <style>
-    .contact-meta a i { color: var(--olive); font-size: .85em; margin-right: .42rem; }
-    .hero-links i { color: var(--olive); margin-right: .42rem; font-size: .85em; }
+    .sidebar-portrait { width: 104px; height: 104px; margin: 22px 0 0; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--sage); }
+    .sidebar-portrait img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 50% 20%; filter: saturate(.82) contrast(.98); }
+    @media (max-width: 800px) { .sidebar-portrait { display: none; } }
   </style>
 </head>
 <body>
   <header class="site-header">
-    <a class="monogram" href="#inicio" aria-label="Inicio">NG<span>·</span></a>
-    <button class="menu-button" aria-controls="menu" aria-expanded="false">Menú <i class="bi bi-list"></i></button>
+    <a class="monogram" href="#inicio" aria-label="Inicio">NG</a>
+    <p class="sidebar-role">Politóloga<br>La Paz, Bolivia</p>
+    <figure class="sidebar-portrait"><img src="assets/img/profile-new.png" alt="Retrato de Natalia Guerreros"></figure>
+    <button class="menu-button" aria-controls="menu" aria-expanded="false">Menú <i class="bi bi-list" aria-hidden="true"></i></button>
     <nav id="menu" class="menu" aria-label="Navegación principal">
-      <a href="#proyectos">Proyectos</a><a href="#educacion">Educación</a><a href="#experiencia">Experiencia</a><a href="#encuentros">Encuentros</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+      <a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#educacion">Educación</a><a href="#experiencia">Experiencia</a><a href="#encuentros">Encuentros</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
     </nav>
+    <div class="sidebar-social" aria-label="Redes sociales"><a href="https://www.instagram.com/nataliaguerrerosbo/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/natalia-belen-guerreros-lima-a11896244/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></div>
   </header>
 
   <main>
     <section id="inicio" class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">POLÍTICA · JUVENTUD · JUSTICIA AMBIENTAL</p>
-        <h1>Natalia<br><em>Guerreros.</em></h1>
+        <p class="eyebrow">CIENCIA POLÍTICA · JUVENTUD · JUSTICIA AMBIENTAL</p>
+        <h1>Natalia<br>Guerreros</h1>
         <div class="hero-intro">
-          <p>Soy Natalia Guerreros, politóloga boliviana, fundadora del voluntariado juvenil Desafío ODS y Champion de Escazú 2026. Trabajo en la intersección entre democracia, participación juvenil y justicia ambiental, impulsando iniciativas que acercan las voces de las juventudes a los espacios de decisión y promueven transformaciones desde nuestros territorios.</p>
-          <p>Creo en el poder de las ideas convertidas en acción y en una Bolivia donde las nuevas generaciones sean protagonistas de su futuro.</p>
+          <p>Soy politóloga con mención en Relaciones Internacionales, fundadora del Voluntariado Juvenil Desafío ODS y Champion de Escazú 2026. Mi trayectoria se desarrolla en torno a la cultura de paz, el liderazgo juvenil, las políticas públicas y la justicia ambiental, con un compromiso constante por fortalecer la participación ciudadana y construir sociedades más democráticas e inclusivas.</p>
+          <p>Mi experiencia abarca el trabajo con organizaciones de la sociedad civil, instituciones y organismos de cooperación internacional, impulsando iniciativas de articulación, formación e incidencia. Me interesa conectar las agendas locales con los espacios de decisión, promoviendo que las voces ciudadanas, especialmente las de las juventudes, se traduzcan en propuestas y acciones con impacto.</p>
         </div>
         <div class="contact-meta"><span>La Paz, Bolivia</span><a href="mailto:natalia.guerreroslima@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>natalia.guerreroslima@gmail.com</a></div>
-        <div class="hero-links"><a href="https://www.instagram.com/nataliaguerrerosbo/" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i>Instagram</a><a href="https://www.linkedin.com/in/natalia-belen-guerreros-lima-a11896244/" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></div>
       </div>
       <figure class="portrait-frame"><img src="assets/img/profile-new.png" alt="Natalia Guerreros"><figcaption>La Paz, Bolivia · 2026</figcaption></figure>
     </section>
